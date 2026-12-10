@@ -53,3 +53,9 @@ Con "reducir movimiento" activado en el sistema no se crea ninguna animación: t
 - `og:image` (1200x630).
 - Los textos de "Cómo trabajamos" (Escuchamos / Proponemos / Hacemos / Seguimos) son una
   propuesta: revisar que describen cómo trabaja Manuel de verdad.
+
+## Carpeta privada: CV de Manuel
+`cv-jee4z6qd0q/` es el CV jugable de Manuel (https://endlesx.com/cv-jee4z6qd0q/). **No lo
+edites aquí**: es una copia de `../../CV-Manuel-Gallego-GBA/04-Sitio-Web/`. Se actualiza con
+`bash ../../CV-Manuel-Gallego-GBA/publicar-en-endlesx.sh subir`. No está enlazada desde la web
+y lleva `noindex`. No la añadas a ningún menú, sitemap ni robots.txt (eso revelaría la dirección).
