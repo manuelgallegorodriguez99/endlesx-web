@@ -1,139 +1,253 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EndlesX. Vídeo, webs y redes para tu marca</title>
-<meta name="description" content="Hacemos vídeos para redes, páginas web y gestión de redes sociales para que tu marca se vea. Tu marca, sin relleno.">
-<meta property="og:title" content="EndlesX. Tu marca, sin relleno.">
-<meta property="og:description" content="Vídeo para redes, páginas web, gestión de redes, ideas y guías de marca.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://endlesx.com/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manuel Gallego Rodríguez | Elige un CV</title>
+<meta name="description" content="Portfolio y CVs de Manuel Gallego Rodríguez: desarrollo con IA y automatización, cumplimiento GxP y CSV en farma, y electricidad e instalaciones.">
 <link rel="canonical" href="https://endlesx.com/">
-<link rel="alternate" hreflang="es" href="https://endlesx.com/">
-<link rel="alternate" hreflang="en" href="https://endlesx.com/en/">
-<link rel="alternate" hreflang="x-default" href="https://endlesx.com/">
-<!-- TODO: og:image (1200x630) -->
-<meta name="theme-color" content="#f3f3ef">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='translate(34 34)'%3E%3Crect x='-30' y='-8' width='60' height='16' fill='%230d0d0e' transform='rotate(-52)'/%3E%3Crect x='-30' y='-8' width='60' height='16' fill='%230d0d0e' transform='rotate(52)'/%3E%3C/g%3E%3Cg transform='translate(31 31)'%3E%3Crect x='-30' y='-8' width='60' height='16' fill='%23ffd32c' transform='rotate(-52)'/%3E%3Crect x='-30' y='-8' width='60' height='16' fill='%23ffd32c' transform='rotate(52)'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css">
+<meta name="theme-color" content="#0d0e12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manuel Gallego Rodríguez | Elige un CV">
+<meta property="og:description" content="Tres CVs, tres caminos: IA y automatización, farma (GxP / CSV) y electricidad y obra.">
+<meta property="og:url" content="https://endlesx.com/">
+<meta property="og:image" content="https://endlesx.com/og/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%230d0e12'/%3E%3Crect x='3' y='4' width='10' height='8' rx='2' fill='%23f2f3f5'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/PlexSans-500.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Plex";src:url("fonts/PlexSans-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url("fonts/PlexSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Plex";src:url("fonts/PlexSans-600.woff2") format("woff2");font-weight:600 700;font-display:swap}
+:root{
+  --bg:#0d0e12; --ink:#f2f3f5; --soft:#c4c7cf; --muted:#9a9ea9; --line:rgba(255,255,255,.12); --glass:rgba(255,255,255,.08);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{min-height:100dvh;font:400 16px/1.5 "Plex",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* fondo ambiente: la portada del CV elegido, desenfocada */
+.amb{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.amb img{position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(56px) saturate(1.15);opacity:0;transition:opacity .7s var(--ease)}
+.amb img.on{opacity:.5}
+.amb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,14,18,.35) 0%,rgba(13,14,18,.55) 40%,var(--bg) 92%)}
+.wrap{position:relative;z-index:1}
+
+.top{max-width:1320px;margin:0 auto;height:72px;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.me{display:flex;align-items:center;gap:12px;font-weight:500}
+.me img{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.seg{display:inline-flex;padding:3px;border-radius:999px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--line)}
+.seg button{min-height:34px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:500;color:var(--soft)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+main{max-width:1320px;margin:0 auto;padding:28px 32px 48px}
+.row-t{font-size:15px;font-weight:500;color:var(--soft)}
+
+/* fila de CVs */
+.row{display:flex;gap:20px;align-items:flex-end;margin-top:16px;padding:14px 4px 10px;min-height:300px}
+.tile{position:relative;flex:none;width:300px;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#1a1c22;text-decoration:none;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);transform-origin:left bottom;transition:transform .45s var(--ease),box-shadow .45s var(--ease),opacity .45s var(--ease),margin .45s var(--ease);opacity:.72}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile img.px{image-rendering:pixelated}
+.tile.sel{transform:scale(1.36);opacity:1;margin-right:110px;box-shadow:0 0 0 3px var(--ink),0 0 0 7px rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.55)}
+.tile:hover{opacity:1}
+.tile.go{transform:scale(1.5);opacity:0;transition-duration:.35s}
+
+/* ficha del CV elegido */
+.info{margin-top:56px;max-width:720px;min-height:250px}
+.kind{display:flex;flex-wrap:wrap;gap:8px}
+.kind span{font-size:13px;font-weight:500;color:var(--soft);padding:4px 10px;border-radius:999px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--line)}
+.info h1{font-size:clamp(32px,4.4vw,52px);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin-top:16px}
+.info p{font-size:18px;color:var(--soft);line-height:1.55;margin-top:14px;max-width:56ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;
+  background:var(--glass);box-shadow:inset 0 0 0 1px var(--line);transition:transform .15s ease,background .2s ease}
+.btn:hover{background:rgba(255,255,255,.14)}
+.btn:active{transform:scale(.98)}
+.btn.main{background:var(--ink);color:var(--bg);box-shadow:none}
+.btn.main:hover{background:#fff}
+.btn .tri{width:0;height:0;border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.info.swap > *{animation:in .45s var(--ease) both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* lista */
+.all{margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}
+.all h2{font-size:20px;font-weight:600}
+.all > p{color:var(--muted);margin-top:4px}
+.rows{list-style:none;margin-top:18px}
+.rows li{display:grid;grid-template-columns:1.4fr 1fr auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows b{font-weight:500}
+.rows span{color:var(--muted);font-size:15px}
+.rows .links{display:flex;gap:18px}
+.rows a{font-size:15px;text-underline-offset:4px;color:var(--soft)}
+.rows a:hover{color:var(--ink)}
+footer{max-width:1320px;margin:0 auto;padding:28px 32px 96px;display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+footer a{color:var(--soft)}
+
+/* barra de botones (estilo consola) */
+.hints{position:fixed;left:0;right:0;bottom:0;z-index:2;height:52px;display:flex;align-items:center;justify-content:flex-end;gap:28px;padding:0 32px;
+  background:rgba(13,14,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.hints span{display:inline-flex;align-items:center;gap:8px}
+.hints kbd{font:600 12px/1 "Plex",sans-serif;min-width:24px;height:24px;padding:0 6px;display:inline-grid;place-items:center;border-radius:999px;background:var(--ink);color:var(--bg)}
+
+@media (max-width:860px){
+  .top{padding:0 20px;height:64px}
+  .me span{display:none}
+  main{padding:12px 0 40px}
+  .row-t,.info,.all{margin-left:20px;margin-right:20px}
+  .row{overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:12px 20px 16px;min-height:0;align-items:center;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  .tile{width:78%;scroll-snap-align:center;transform:none!important;margin-right:0!important;opacity:.6}
+  .tile.sel{opacity:1;box-shadow:0 0 0 3px var(--ink),0 18px 40px rgba(0,0,0,.5)}
+  .info{margin-top:24px;min-height:0}
+  .info p{font-size:17px}
+  .acts{gap:10px}
+  .btn{padding:0 18px;min-height:48px;font-size:16px}
+  .rows li{grid-template-columns:1fr;gap:4px}
+  .hints{display:none}
+  footer{padding:24px 20px 40px}
+}
+@media (hover:none){.hints{display:none}footer{padding-bottom:40px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
-
-<nav class="nav" aria-label="Principal">
-  <a href="#inicio" class="lg edge nav-logo" style="--s:28px" aria-label="EndlesX, inicio"><span class="w">ENDLES</span><span class="tx"><span class="tx-in"><i></i><i></i></span></span></a>
-  <ul>
-    <li class="hide-sm"><a href="#que-hacemos">Qué hacemos</a></li>
-    <li class="hide-sm"><a href="#como-trabajamos">Cómo trabajamos</a></li>
-    <li><a href="#contacto">Contacto</a></li>
-    <li><a class="nav-lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a></li>
-  </ul>
-</nav>
-
-<main>
-
-  <!-- Cabecera: al bajar, la X se cae y se estira hasta llenar la pantalla -->
-  <header class="hero" id="inicio">
-    <div class="hero-logo">
-      <span class="lg edge" aria-hidden="true"><span class="w"><span>E</span><span>N</span><span>D</span><span>L</span><span>E</span><span>S</span></span><span class="tx" id="heroX"><span class="tx-in"><i></i><i></i></span></span></span>
-    </div>
-    <div class="hero-bottom">
-      <h1>Tu marca, sin <span class="strike">relleno</span>.</h1>
-      <div class="hero-side">
-        <p>Nosotros nos encargamos de todo: tus redes sociales, tu web, tu marca y tu contenido.</p>
-        <a class="btn" href="#que-hacemos">Qué hacemos</a>
-      </div>
-    </div>
+<div class="amb" aria-hidden="true">
+  <img src="img/covers/ai.png" alt="" data-id="ai" class="on">
+  <img src="img/covers/pharma.jpg" alt="" data-id="ph">
+  <img src="img/covers/build.png" alt="" data-id="bd">
+</div>
+<div class="wrap">
+  <header class="top">
+    <div class="me"><img src="img/manuel.jpg" alt="" width="36" height="36"><span>Manuel Gallego Rodríguez</span></div>
+    <div class="seg" role="group" aria-label="Idioma / Language"><button type="button" lang="es" aria-pressed="true">ES</button><button type="button" lang="en" aria-pressed="false">EN</button></div>
   </header>
 
-  <!-- Manifiesto sobre amarillo -->
-  <section class="manifesto" aria-label="Qué nos mueve">
-    <p class="manifesto-text" id="manifesto">Tu marca no necesita más ruido. Necesita una idea clara, bien contada y que te represente. Todo lo demás es <span class="strike ink">relleno</span>.</p>
-  </section>
+  <main>
+    <p class="row-t" data-t="rowT">Elige un CV</p>
+    <nav class="row" id="row" aria-label="CVs">
+      <a class="tile sel" href="ai/" data-id="ai"><img class="px" src="img/covers/ai.png" alt="" width="960" height="640"></a>
+      <a class="tile" href="pharma/" data-id="ph"><img src="img/covers/pharma.jpg" alt="" width="1040" height="650"></a>
+      <a class="tile" href="build/" data-id="bd"><img class="px" src="img/covers/build.png" alt="" width="640" height="577"></a>
+    </nav>
 
-  <!-- Qué hacemos: carteles pegados que pasan en horizontal -->
-  <section class="services" id="que-hacemos">
-    <div class="services-head wrap">
-      <h2 data-reveal>Qué hacemos</h2>
-      <p data-reveal>Todo lo que tu marca necesita para verse bien en internet, hecho por el mismo equipo y con la misma idea.</p>
-    </div>
-    <div class="svc-track">
-      <article class="card card-paper">
-        <span class="tape"></span>
-        <div class="card-photo"><img src="assets/img/foto-camera.jpg" alt="" loading="lazy"></div>
-        <h3>Vídeo para redes</h3>
-        <p>Reels, shorts y vídeos largos editados con ritmo, para que se vean hasta el final.</p>
-        <span class="meta">Reels / shorts / vídeo largo</span>
-      </article>
-      <article class="card card-ink">
-        <span class="tape"></span>
-        <div class="card-photo"><img src="assets/img/foto-web.jpg" alt="" loading="lazy"></div>
-        <h3>Páginas web</h3>
-        <p>Diseño y desarrollo de webs que explican bien lo que haces y se ven bien en el móvil.</p>
-        <span class="meta">Presupuesto según proyecto</span>
-      </article>
-      <article class="card card-yellow">
-        <span class="tape tape-ink"></span>
-        <h3 class="big">Gestión de redes</h3>
-        <p>Nos ocupamos de las redes de tu marca: qué publicar, cuándo y cómo, para que no tengas que pensar en ello.</p>
-        <span class="meta">Instagram / TikTok / YouTube</span>
-      </article>
-      <article class="card card-paper">
-        <span class="tape"></span>
-        <h3 class="big">Ideas y dirección <span class="strike">creativa</span></h3>
-        <p>Proponemos, no solo ejecutamos. Te decimos qué contar y cómo contarlo para que tu marca se reconozca.</p>
-        <span class="meta">Conceptos / campañas / contenido</span>
-      </article>
-      <article class="card card-paper">
-        <span class="tape"></span>
-        <div class="card-guide"><span class="lg edge" style="--s:64px"><span class="w">ENDLES</span><span class="tx"><span class="tx-in"><i></i><i></i></span></span></span></div>
-        <h3>Guías de marca</h3>
-        <p>Colores, tipografías, logo y estilo de vídeo en un documento, para que tu marca sea siempre la misma.</p>
-        <span class="meta">Como la nuestra</span>
-      </article>
-    </div>
-  </section>
+    <section class="info" id="info" aria-live="polite">
+      <div class="kind" id="kind"></div>
+      <h1 id="title"></h1>
+      <p id="desc"></p>
+      <div class="acts">
+        <a class="btn main" id="go" href="ai/"><span class="tri" aria-hidden="true"></span><span id="goT"></span></a>
+        <a class="btn" id="pdfEs" href="docs/CV_Manuel_Gallego_IA_ES.pdf" download>PDF ES</a>
+        <a class="btn" id="pdfEn" href="docs/CV_Manuel_Gallego_AI_EN.pdf" download>PDF EN</a>
+      </div>
+    </section>
 
-  <!-- Cómo trabajamos: una cinta que se desenrolla -->
-  <section class="process wrap" id="como-trabajamos">
-    <div class="process-head">
-      <h2 data-reveal>Cómo trabajamos</h2>
-      <p data-reveal>Cuatro pasos, siempre los mismos. Y el último no termina nunca.</p>
-    </div>
-    <div class="steps">
-      <span class="steps-line" aria-hidden="true"></span>
-      <ol>
-      <li data-reveal><h3>Escuchamos</h3><p>Cuadramos una llamada y nos cuentas tu marca, lo que haces y a quién quieres llegar.</p></li>
-      <li data-reveal><h3>Proponemos</h3><p>Te enseñamos una idea clara antes de ponernos a producir nada.</p></li>
-      <li data-reveal><h3>Hacemos</h3><p>Vídeos, web y contenido para redes, con esa idea como hilo.</p></li>
-      <li data-reveal><h3>Seguimos</h3><p>Publicamos, vemos qué funciona y ajustamos. Tu marca no se para.</p></li>
-      </ol>
-    </div>
-  </section>
+    <section class="all" aria-labelledby="allT">
+      <h2 id="allT" data-t="allT">Todos los CVs</h2>
+      <p data-t="allP">Enlace directo a cada web y a sus PDF en español y en inglés.</p>
+      <ul class="rows" id="rows"></ul>
+    </section>
+  </main>
 
-  <!-- Contacto: la X vuelve a su sitio -->
-  <section class="contact" id="contacto">
-    <div class="wrap">
-      <h2 data-reveal>¿Hablamos?</h2>
-      <p data-reveal>Cuadramos una llamada, nos cuentas qué necesita tu marca y te decimos cómo lo haríamos. Sin compromiso.</p>
-      <a class="btn" href="mailto:hola@endlesx.com?subject=Quiero%20reservar%20una%20llamada&amp;body=Hola%2C%20soy%20...%0A%0AMi%20marca%3A%20%0AQu%C3%A9%20necesito%20(v%C3%ADdeo%2C%20web%2C%20redes...)%3A%20%0ACu%C3%A1ndo%20me%20viene%20bien%20la%20llamada%3A%20%0AMi%20tel%C3%A9fono%3A%20" data-reveal>Reservar llamada</a>
-    </div>
-    <div class="contact-logo" aria-hidden="true">
-      <span class="lg edge"><span class="w">ENDLES</span><span class="tx" id="endX"><span class="tx-in"><i></i><i></i></span></span></span>
-    </div>
-  </section>
+  <footer>
+    <a href="mailto:manuelgallegorodriguez@outlook.com">manuelgallegorodriguez@outlook.com</a>
+    <a href="https://www.linkedin.com/in/manuel-gallego-rodr%C3%ADguez-5b63ab320" target="_blank" rel="noopener">LinkedIn</a>
+  </footer>
+</div>
+<div class="hints" aria-hidden="true"><span><kbd>←</kbd><kbd>→</kbd><span data-t="hMove">Elegir</span></span><span><kbd>↵</kbd><span data-t="hGo">Abrir</span></span></div>
 
-</main>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const IDS = ["ai", "ph", "bd"];
+const CV = {
+  ai: { href: "ai/", pdf: { es: "docs/CV_Manuel_Gallego_IA_ES.pdf", en: "docs/CV_Manuel_Gallego_AI_EN.pdf" } },
+  ph: { href: "pharma/", pdf: { es: "docs/CV_Manuel_Gallego_Farma_ES.pdf", en: "docs/CV_Manuel_Gallego_Pharma_EN.pdf" } },
+  bd: { href: "build/", pdf: { es: "docs/CV_Manuel_Gallego_Electricista_ES.pdf", en: "docs/CV_Manuel_Gallego_Electrician_EN.pdf" } }
+};
+const T = {
+  es: {
+    title: "Manuel Gallego Rodríguez | Elige un CV", rowT: "Elige un CV", allT: "Todos los CVs", allP: "Enlace directo a cada web y a sus PDF en español y en inglés.",
+    web: "Ver web", hMove: "Elegir", hGo: "Abrir",
+    d: {
+      ai: { t: "Desarrollo con IA, agentes y automatización", k: ["Juego de exploración", "ES / EN"], p: "Apps, agentes de IA y automatizaciones hechas con Claude Code, con el rigor de 4 años en un entorno regulado.", go: "Jugar" },
+      ph: { t: "CSV / CSA y cumplimiento GxP", k: ["CV clásico", "ES / EN"], p: "21 CFR Part 11, integridad de datos y retirada de sistemas. Más de 4 años en MSD (Merck), Irlanda.", go: "Abrir CV" },
+      bd: { t: "Electricidad, instalaciones y obra", k: ["Plataformas 8-bit", "ES / EN"], p: "Climatización, electricidad, placas solares y puntos de recarga. Carné de instalador en curso.", go: "Jugar" }
+    }
+  },
+  en: {
+    title: "Manuel Gallego Rodríguez | Choose a CV", rowT: "Choose a CV", allT: "All CVs", allP: "Direct link to every site and its PDFs in Spanish and English.",
+    web: "View site", hMove: "Choose", hGo: "Open",
+    d: {
+      ai: { t: "AI development, agents and automation", k: ["Exploration game", "ES / EN"], p: "Apps, AI agents and automations built with Claude Code, with the rigour of 4 years in a regulated industry.", go: "Play" },
+      ph: { t: "CSV / CSA and GxP compliance", k: ["Classic CV", "ES / EN"], p: "21 CFR Part 11, Data Integrity and system retirement. 4+ years at MSD (Merck), Ireland.", go: "Open CV" },
+      bd: { t: "Electrical, installations and construction", k: ["8-bit platformer", "ES / EN"], p: "HVAC, electrical, solar PV and EV charging points. Installer licence in progress.", go: "Play" }
+    }
+  }
+};
+let L = "es", sel = "ai";
+const tiles = [...document.querySelectorAll(".tile")];
+const url = id => CV[id].href + "?lang=" + L;
 
-<footer class="footer wrap">
-  <span>© 2026 EndlesX</span>
-  <span>Vídeo / Web / Redes</span>
-  <!-- TODO: enlaces a redes sociales -->
-</footer>
+function select(id, opts = {}) {
+  const changed = id !== sel; sel = id;
+  tiles.forEach(t => { const on = t.dataset.id === id; t.classList.toggle("sel", on); t.setAttribute("aria-current", on ? "true" : "false"); });
+  document.querySelectorAll(".amb img").forEach(i => i.classList.toggle("on", i.dataset.id === id));
+  const d = T[L].d[id];
+  $("#kind").innerHTML = d.k.map(k => `<span>${k}</span>`).join("");
+  $("#title").textContent = d.t; $("#desc").textContent = d.p; $("#goT").textContent = d.go;
+  $("#go").href = url(id); $("#pdfEs").href = CV[id].pdf.es; $("#pdfEn").href = CV[id].pdf.en;
+  if (changed && !RM) { const i = $("#info"); i.classList.remove("swap"); void i.offsetWidth; i.classList.add("swap"); }
+  if (opts.focus) { const t = tiles.find(t => t.dataset.id === id); t.focus({ preventScroll: true }); if (innerWidth <= 860) t.scrollIntoView({ behavior: RM ? "auto" : "smooth", inline: "center", block: "nearest" }); }
+}
+function launch(id) {
+  const href = url(id), t = tiles.find(t => t.dataset.id === id);
+  if (RM) { location.href = href; return; }
+  t.classList.add("go"); setTimeout(() => { location.href = href; }, 300);
+}
+function setLang(l) {
+  L = l; document.documentElement.lang = l; document.title = T[l].title;
+  document.querySelectorAll("[data-t]").forEach(e => { e.textContent = T[l][e.dataset.t]; });
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.lang === l));
+  tiles.forEach(t => { t.href = url(t.dataset.id); t.setAttribute("aria-label", T[l].d[t.dataset.id].t); });
+  $("#rows").innerHTML = IDS.map(id => `<li><b>${T[l].d[id].t}</b><span>${T[l].d[id].k[0]}</span><span class="links"><a href="${url(id)}">${T[l].web}</a><a href="${CV[id].pdf.es}" download>PDF ES</a><a href="${CV[id].pdf.en}" download>PDF EN</a></span></li>`).join("");
+  try { localStorage.setItem("mg-lang", l); } catch (e) {}
+  select(sel);
+}
 
-<script src="assets/js/gsap.min.js"></script>
-<script src="assets/js/ScrollTrigger.min.js"></script>
-<script src="assets/js/main.js"></script>
+const canHover = matchMedia("(hover: hover)").matches;
+tiles.forEach(t => {
+  const id = t.dataset.id;
+  if (canHover) t.addEventListener("mouseenter", () => select(id));
+  t.addEventListener("focus", () => select(id));
+  t.addEventListener("click", e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    if (sel !== id && !canHover) { select(id, { focus: true }); return; }
+    select(id); launch(id);
+  });
+});
+$("#go").addEventListener("click", e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); launch(sel); });
+addEventListener("keydown", e => {
+  if (e.target.closest && e.target.closest(".all, .acts, .seg, footer")) return;
+  const i = IDS.indexOf(sel);
+  if (e.key === "ArrowRight") { e.preventDefault(); select(IDS[Math.min(i + 1, 2)], { focus: true }); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); select(IDS[Math.max(i - 1, 0)], { focus: true }); }
+  if (e.key === "Enter") { e.preventDefault(); launch(sel); }
+});
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setLang(b.lang)));
+/* en el móvil, el CV centrado en la fila es el elegido */
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && innerWidth <= 860) select(e.target.dataset.id); }), { root: $("#row"), threshold: 0.8 });
+  tiles.forEach(t => io.observe(t));
+}
+const saved = (() => { try { return localStorage.getItem("mg-lang"); } catch (e) { return null; } })();
+setLang(saved === "en" || saved === "es" ? saved : (/^es/i.test(navigator.language || "es") ? "es" : "en"));
+</script>
 </body>
 </html>

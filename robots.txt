@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cv-jee4z6qd0q/
+Sitemap: https://endlesx.com/sitemap.xml
